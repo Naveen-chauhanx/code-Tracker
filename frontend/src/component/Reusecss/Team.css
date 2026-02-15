@@ -1,0 +1,115 @@
+.row-container {
+  display: flex;
+  justify-content: space-between;
+  padding: 2rem;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.column {
+  flex: 1;
+  min-width: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 1.5rem;
+  border-radius: 10px;
+  color: #fff;
+  transition: transform 0.3s ease;
+  text-align: center;
+}
+
+.centered-hr {
+  width: 50%;
+  margin: 20px auto;
+  border: none;
+  border-top: 2px solid #07d6ff; 
+}
+
+.column:hover {
+  transform: translateY(-5px);
+}
+
+/* Team-specific styles */
+.blue-team {
+  background-color: #000000;
+  box-shadow: 0 0 15px rgba(0, 123, 255, 0.3);
+}
+
+.red-team {
+  background-color: #000000;
+  box-shadow: 0 0 15px rgba(77, 193, 255, 0.3);
+}
+
+/* Styled heading with underline */
+.column h2 {
+  position: relative;
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+  text-align: center;
+}
+
+.blue-team h2::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 3px;
+  background-color: #007bff;
+  margin: 0.5rem auto 0;
+  border-radius: 5px;
+}
+
+.red-team h2::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 3px;
+  background-color: #ff4d4d;
+  margin: 0.5rem auto 0;
+  border-radius: 5px;
+}
+
+/* Button styling */
+.action-btn {
+  margin-top: 1.5rem;
+  padding: 0.7rem 1.5rem;
+  background-color: transparent;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.blue-btn {
+  border: 2px solid #007bff;
+  color: #007bff;
+}
+
+.blue-btn:hover {
+  background-color: #007bff;
+  color: #fff;
+}
+
+.red-btn {
+  border: 2px solid #ff4d4d;
+  color: #ff4d4d;
+}
+
+.red-btn:hover {
+  background-color: #ff4d4d;
+  color: #fff;
+}
+
+/* Responsive layout */
+@media screen and (max-width: 768px) {
+  .row-container {
+    flex-direction: column;
+    padding: 1rem;
+  }
+
+  .column {
+    width: 100%;
+    margin-bottom: 1.5rem;
+  }
+}

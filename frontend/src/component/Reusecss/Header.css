@@ -1,0 +1,51 @@
+/* Importing Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@900&family=Inter:wght@300&display=swap');
+/* Header Component Styling */
+
+
+  @font-face {
+    font-family: 'Transformers';
+    src: url('../font/Transformers Movie.ttf') format('truetype'); /* Adjusted file path */
+    font-weight: normal;
+    font-style: normal;
+  }  
+  
+
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 2rem;
+  width: 100vw;
+  font-size: 0.9rem;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 50;
+  background-color: transparent;
+  backdrop-filter: blur(10px);
+}
+
+  
+  .logo {
+    font-family: 'Transformers', sans-serif;
+    font-size: 1.2rem;
+    line-height: 1;
+    color: #ccc;
+    font-weight: 1000;
+  }
+  
+  nav a {
+    margin-left: 2rem;
+    text-decoration: none;
+    color: #ccc;
+    font-weight: 300;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+  }
+
+  nav a:hover {
+    color: #07d6ff;
+  }
+  

@@ -1,0 +1,19 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    color: #cbd2e0;
+    font-family: "Arial", sans-serif;
+  }
+  
+  .app {
+    background: #1b1e2b;  
+    display: flex;
+    flex-direction: column;
+    width: 100vw;
+    align-items: center;
+  }
+  

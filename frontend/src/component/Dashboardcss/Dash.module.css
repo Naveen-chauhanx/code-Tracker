@@ -1,0 +1,429 @@
+.profilePage {
+    padding: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    max-width: 900px;
+    margin: 100px auto;
+    border-radius: 16px;
+    background-color: rgb(32, 31, 31);
+    box-shadow: 0 8px 30px rgba(0, 166, 255, 0.314);
+    color: #ffffff;
+    position: relative;
+  }
+  
+  .profileHeader {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 30px;
+    gap: 30px;
+    flex-wrap: wrap;
+  }
+
+  .profileTextarea {
+  width: 100%;
+  min-height: 80px;
+  padding: 10px;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-top: 10px;
+  resize: vertical;
+}
+
+.cancelButton {
+  background-color: #eee;
+  color: #333;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  margin-left: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.cancelButton:hover {
+  background-color: #ddd;
+}
+
+  
+  .imageContainer {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 150px;
+  }
+  
+  .headerActions {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: auto;
+  }
+  
+  .profileImage {
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border: 5px solid #00a6ff;
+    box-shadow: 0 4px 12px rgba(0, 166, 255, 0.4);
+    transition: transform 0.3s ease;
+  }
+  
+  .profileImage:hover {
+    transform: scale(1.05);
+  }
+  
+  .fileInput {
+    display: none;
+  }
+  
+  .changeImageBtn {
+    margin-top: 15px;
+    padding: 8px 16px;
+    background-color: #00a6ff;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+  }
+  
+  .changeImageBtn:hover {
+    background-color: #0088cc;
+    transform: translateY(-2px);
+  }
+  
+  .profileInfo {
+    flex: 1;
+    min-width: 250px;
+  }
+  
+  .profileName {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 5px;
+  }
+  
+  .profileUsername {
+    font-size: 1.4rem;
+    font-weight: 500;
+    color: #a0aec0;
+    margin-bottom: 15px;
+  }
+  
+  .profileBio {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #ffffff;
+    margin-bottom: 30px;
+    padding: 15px;
+    background-color: rgba(0, 166, 255, 0.1);
+    border-radius: 8px;
+    border-left: 4px solid #00a6ff;
+  }
+  
+  .bioInput {
+    width: 100%;
+    min-height: 100px;
+    padding: 15px;
+    font-size: 1.1rem;
+    border: 2px solid #00a6ff;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    resize: vertical;
+    font-family: inherit;
+    background-color: rgba(0, 0, 0, 0.2);
+    color: white;
+  }
+  
+  .profileDetails {
+    padding: 0;
+    margin-bottom: 30px;
+  }
+  
+  .detailItem {
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  
+  .detailItem strong {
+    color: #00a6ff;
+    min-width: 100px;
+    display: inline-block;
+  }
+  
+  .profileInput {
+    padding: 12px 15px;
+    font-size: 1rem;
+    border: 2px solid #00a6ff;
+    border-radius: 8px;
+    width: 100%;
+    transition: all 0.3s ease;
+    background-color: rgba(0, 0, 0, 0.2);
+    color: white;
+  }
+  
+  .profileInput:focus {
+    outline: none;
+    border-color: #00a6ff;
+    box-shadow: 0 0 0 3px rgba(0, 166, 255, 0.3);
+  }
+  
+  .buttonGroup {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 0;
+    justify-content: flex-start;
+  }
+  
+  .editButton {
+    padding: 12px 30px;
+    background: linear-gradient(135deg, #00a6ff, #0062ff);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+
+  .errorMessage {
+    color: red;
+    font-size: 14px;
+    margin-top: 5px;
+  }
+  
+  .bioSection {
+    margin-top: 1.5rem;
+    width: 100%;
+    text-align: center;
+  }
+
+  .editButton:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 166, 255, 0.3);
+  }
+  
+  .cancelButton {
+    padding: 12px 30px;
+    background: transparent;
+    color: #a0aec0;
+    border: 2px solid #a0aec0;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+  }
+  
+  .cancelButton:hover {
+    background: rgba(160, 174, 192, 0.1);
+    color: white;
+    border-color: white;
+  }
+  
+  .connectTitle {
+    font-size: 1.5rem;
+    color: #ffffff;
+    margin-bottom: 20px;
+    position: relative;
+    padding-bottom: 10px;
+  }
+  
+  .connectTitle::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 60px;
+    height: 3px;
+    background-color: #00a6ff;
+    border-radius: 3px;
+  }
+  
+  .connectButtons {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+  
+  .connectButton {
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: white;
+  }
+  
+  .connectButton:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  }
+  
+  .connectButton i {
+    font-size: 1.3rem;
+  }
+  
+  .codeforce {
+    background: linear-gradient(135deg, #7b7b7b, #5a5a5a);
+  }
+  
+  .leetcode {
+    background: linear-gradient(135deg, #f89f1b, #f37121);
+  }
+  
+  .gfg {
+    background: linear-gradient(135deg, #2ec866, #1e9c54);
+  }
+  
+  .codingninja {
+    background: linear-gradient(135deg, #333, #000);
+  }
+  
+  .platformInputGroup {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 8px;
+  }
+  
+  .platformInput {
+    padding: 12px 15px;
+    font-size: 1rem;
+    border: 2px solid #00a6ff;
+    border-radius: 8px;
+    width: 100%;
+    transition: all 0.3s ease;
+    background-color: rgba(0, 0, 0, 0.2);
+    color: white;
+  }
+  
+  .platformActionButtons {
+    display: flex;
+    gap: 8px;
+    width: 100%;
+  }
+  
+  .platformSaveButton {
+    padding: 10px;
+    background: linear-gradient(135deg, #00a6ff, #0062ff);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    flex: 1;
+  }
+  
+  .platformSaveButton:hover {
+    background: linear-gradient(135deg, #0088cc, #0044ff);
+  }
+  
+  .platformCancelButton {
+    padding: 10px;
+    background: transparent;
+    color: #a0aec0;
+    border: 2px solid #a0aec0;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    flex: 1;
+  }
+  
+  .platformCancelButton:hover {
+    background: rgba(160, 174, 192, 0.1);
+    color: white;
+    border-color: white;
+  }
+  
+  @media (max-width: 768px) {
+    .profilePage {
+      padding: 25px;
+    }
+  
+    .profileHeader {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 20px;
+    }
+  
+    .headerActions {
+      margin-left: 0;
+      margin-top: 20px;
+      width: 100%;
+    }
+  
+    .buttonGroup {
+      justify-content: center;
+    }
+  
+    .profileInfo {
+      text-align: center;
+    }
+  
+    .detailItem {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  
+    .connectButtons {
+      grid-template-columns: 1fr;
+    }
+  
+    .platformInputGroup {
+      grid-column: span 1;
+    }
+  }
+
+  /* Add these to your CSS file */
+  .divider {
+    height: 1px;
+    background-color: rgba(0, 166, 255, 0.3);
+    margin: 25px 0;
+    width: 100%;
+  }
+  
+  .handleText {
+    color: #00a6ff;
+    font-style: italic;
+  }
+  
+  .detailItem {
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 0;
+  }
+  
+  .detailItem strong {
+    color: #ffffff;
+    min-width: 100px;
+    display: inline-block;
+  }
+  
+  .detailItem span {
+    color: #a0aec0;
+  }

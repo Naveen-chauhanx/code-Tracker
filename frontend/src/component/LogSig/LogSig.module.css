@@ -1,0 +1,384 @@
+/* CSS Variables */
+:root {
+  --primary: #07d6ff;
+  --primary-dark: #0397b5;
+  --text-main: #ffffff;
+  --text-secondary: rgba(255, 255, 255, 0.7);
+  --bg: #0b141a;
+  --card-bg: rgba(20, 24, 27, 0.8);
+  --card-border: rgba(255, 255, 255, 0.08);
+  --shadow: 0 8px 32px rgba(0, 255, 227, 0.1);
+  --error: #ff4767;
+}
+
+/* Base Container Styles */
+.container {
+  font-family: "Inter", sans-serif;
+  background-color: var(--bg);
+  color: var(--text-main);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  overflow: auto; /* Changed from hidden */
+  position: relative;
+  padding: 60px 20px; /* Reduced padding */
+}
+
+.bgOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(
+    circle at center,
+    rgba(37, 211, 102, 0.1) 0%,
+    transparent 60%
+  );
+  z-index: -1;
+}
+
+/* Auth Container Layout */
+.authContainer {
+  width: 100%;
+  max-width: 1200px;
+  position: relative;
+  padding: 20px;
+}
+
+/* Tabs Navigation */
+.authTabs {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 30px; /* Reduced */
+  z-index: 10;
+  position: relative;
+}
+
+.authTab {
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 500;
+  background: transparent;
+  color: var(--text-secondary);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.authTab.active {
+  color: var(--text-main);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.authTab:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Cards Container */
+.cardsContainer {
+  position: relative;
+  height: auto; /* Changed from fixed height */
+  min-height: 500px; /* Added minimum */
+  overflow: visible; /* Changed from hidden */
+}
+
+/* Auth Card Styles */
+.authCard {
+  width: 360px;
+  padding: 28px; /* Reduced */
+  border-radius: 16px;
+  background: var(--card-bg);
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--card-border);
+  box-shadow: var(--shadow);
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%) scale(0.9);
+  opacity: 0.4;
+  pointer-events: none;
+  transition: all 0.6s ease;
+}
+
+.authCard.active {
+  transform: translateX(-50%) scale(1);
+  opacity: 1;
+  pointer-events: auto;
+  z-index: 2;
+  filter: none;
+}
+
+.authCard:not(.active) {
+  filter: blur(3px) brightness(0.5);
+}
+
+.authCard.left {
+  transform: translateX(-150%) scale(0.9);
+}
+
+.authCard.right {
+  transform: translateX(50%) scale(0.9);
+}
+
+.authCard h2 {
+  font-size: 24px;
+  margin-bottom: 20px; /* Reduced */
+  text-align: center;
+}
+
+/* Form Elements */
+.formGroup {
+  margin-bottom: 14px; /* Reduced */
+}
+
+.formGroup label {
+  display: block;
+  margin-bottom: 6px; /* Reduced */
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.formGroup input {
+  width: 100%;
+  padding: 12px 16px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--card-border);
+  border-radius: 8px;
+  color: var(--text-main);
+  font-size: 14px;
+  box-sizing: border-box; /* Added */
+}
+
+.formGroup input:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 2px rgba(37, 211, 102, 0.2);
+}
+
+/* Password Input Wrapper */
+.passwordWrapper {
+  position: relative;
+}
+
+.showPasswordBtn {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: var(--primary);
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: color 0.3s ease;
+  padding: 4px; /* Added */
+}
+
+.showPasswordBtn:hover {
+  color: var(--primary-dark);
+}
+
+/* Team Selection Buttons */
+.teamSelection {
+  margin: 10px 0 14px; /* Adjusted */
+}
+
+.teamSelection p {
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.teamButtons {
+  display: flex;
+  gap: 8px; /* Reduced */
+}
+
+.teamButton {
+  flex: 1;
+  padding: 10px 12px; /* Adjusted */
+  border: 1px solid var(--card-border);
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 13px; /* Reduced */
+  transition: all 0.3s ease;
+  background: rgba(255, 255, 255, 0.05);
+  box-sizing: border-box; /* Added */
+}
+
+.blue {
+  color: #07d6ff;
+}
+
+.blue:hover {
+  background: rgba(7, 214, 255, 0.1);
+  border-color: rgba(7, 214, 255, 0.3);
+}
+
+.blueActive {
+  background: rgba(7, 214, 255, 0.2);
+  border-color: #07d6ff;
+  color: white;
+  box-shadow: 0 0 10px rgba(7, 214, 255, 0.3);
+}
+
+.red {
+  color: #ff4767;
+}
+
+.red:hover {
+  background: rgba(255, 71, 103, 0.1);
+  border-color: rgba(255, 71, 103, 0.3);
+}
+
+.redActive {
+  background: rgba(255, 71, 103, 0.2);
+  border-color: #ff4767;
+  color: white;
+  box-shadow: 0 0 10px rgba(255, 71, 103, 0.3);
+}
+
+/* Error Message */
+.errorMessage {
+  color: var(--error);
+  font-size: 13px;
+  margin: -6px 0 10px 0;
+  height: 16px;
+  display: block;
+}
+
+/* Buttons */
+.submitBtn {
+  width: 100%;
+  padding: 12px; /* Adjusted */
+  background: var(--primary);
+  color: #111;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px; /* Adjusted */
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-top: 12px; /* Reduced */
+  box-sizing: border-box; /* Added */
+}
+
+.submitBtn:hover {
+  background: var(--primary-dark);
+  color: white;
+}
+
+.forgotPasswordBtn {
+  background: none;
+  border: none;
+  color: var(--primary);
+  text-align: left;
+  margin-bottom: 8px; /* Reduced */
+  padding: 0;
+  font-size: 0.85rem; /* Adjusted */
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.forgotPasswordBtn:hover {
+  color: var(--primary-dark);
+}
+
+/* Verification Code Styles */
+.codeInstructions {
+  text-align: center;
+  color: var(--text-secondary);
+  font-size: 14px;
+  margin-bottom: 18px; /* Reduced */
+}
+
+.codeInputs {
+  display: flex;
+  justify-content: center;
+  gap: 8px; /* Reduced */
+  margin-bottom: 18px; /* Reduced */
+}
+
+.codeInputs input {
+  width: 40px;
+  height: 50px;
+  text-align: center;
+  font-size: 20px;
+  padding: 0;
+  border-radius: 8px;
+}
+
+.resendCode {
+  text-align: center;
+  margin: 10px;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.resendCode a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+/* Effects */
+.glowBorder {
+  box-shadow: 0 0 10px #07d6ff, 0 0 20px #07d6ff;
+  border: 1px solid #07d6ff;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .container {
+    padding: 40px 16px;
+  }
+  
+  .authCard {
+    width: 100%;
+    max-width: 340px;
+    padding: 24px 20px;
+  }
+
+  .authCard h2 {
+    font-size: 22px;
+    margin-bottom: 18px;
+  }
+
+  .authTab {
+    padding: 10px 20px;
+    font-size: 15px;
+  }
+
+  .teamButton {
+    padding: 8px 10px;
+    font-size: 12px;
+  }
+
+  .submitBtn {
+    padding: 11px;
+  }
+}
+
+@media (max-width: 480px) {
+  .authTabs {
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+  
+  .formGroup input {
+    padding: 10px 14px;
+  }
+  
+  .codeInputs input {
+    width: 36px;
+    height: 46px;
+    font-size: 18px;
+  }
+}
+
+

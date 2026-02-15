@@ -1,0 +1,214 @@
+/* SupportPage.module.css */
+.supportPage {
+    background-color: var(--dark-bg);
+    color: var(--light-text);
+    line-height: 1.6;
+    font-size: 12px;
+  }
+  
+  :root {
+    --primary: #07d6ff; /* Level X blue */
+    --secondary: #000000;
+    --dark-bg: #121212;
+    --light-text: #ffffff;
+    --gray: #7A7A7A;
+    --card-bg: #1a1a1a;
+  }
+  
+  .container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  /* Hero Section */
+  .supportHero {
+    padding: 100px 0;
+    text-align: center;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                url('https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1472&q=80');
+    background-size: cover;
+    background-position: center;
+  }
+  
+  .supportHero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    color: var(--primary);
+  }
+  
+  .supportHero p {
+    font-size: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+  
+  /* Support Content Layout */
+  .supportContainer {
+    display: flex;
+    padding: 80px 0;
+  }
+  
+  @media (max-width: 992px) {
+    .supportContainer {
+      flex-direction: column;
+    }
+  }
+  
+  /* Sidebar Styles */
+  .supportSidebar {
+    width: 300px;
+    flex-shrink: 0;
+    margin-right: 40px;
+    position: sticky;
+    top: 100px;
+    height: fit-content;
+  }
+  
+  @media (max-width: 992px) {
+    .supportSidebar {
+      width: 100%;
+      position: static;
+      margin-right: 0;
+      margin-bottom: 40px;
+    }
+  }
+  
+  .sidebarMenu {
+    background-color: var(--card-bg);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  }
+  
+  .menuItem {
+    border-bottom: 1px solid #333;
+    font-size: 16px;
+  }
+  
+  .menuItem:last-child {
+    border-bottom: none;
+  }
+  
+  .menuButton {
+    display: block;
+    width: 100%;
+    padding: 15px 20px;
+    color: var(--light-text);
+    text-decoration: none;
+    transition: all 0.3s;
+    background: none;
+    border: none;
+    text-align: left;
+    cursor: pointer;
+    font-size: 18px;
+  }
+  
+  .menuButton:hover, .menuButton.active {
+    background-color: rgba(7, 214, 255, 0.1);
+    color: var(--primary);
+  }
+  
+  .menuIcon {
+    margin-right: 10px;
+    width: 20px;
+    text-align: center;
+  }
+  
+  /* Main Content Styles */
+  .supportContent {
+    flex: 1;
+  }
+  
+  .contentSection {
+    background-color: var(--card-bg);
+    border-radius: 10px;
+    padding: 40px;
+    margin-bottom: 40px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    display: none;
+  }
+  
+  .contentSection.active {
+    display: block;
+    animation: fadeIn 0.5s ease;
+  }
+  
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  .contentSection h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: var(--primary);
+    padding-bottom: 15px;
+    border-bottom: 1px solid #333;
+  }
+  
+  .contentSection h3 {
+    font-size: 24px;
+    margin: 30px 0 15px;
+    color: var(--light-text);
+  }
+  
+  .contentSection p {
+    margin-bottom: 15px;
+  }
+  
+  .contentSection ol,
+  .contentSection ul {
+    margin-bottom: 15px;
+    padding-left: 20px;
+  }
+  
+  .contentSection li {
+    margin-bottom: 8px;
+  }
+  
+  /* FAQ Styles */
+  .faqItem {
+    margin-bottom: 20px;
+    border-bottom: 1px solid #333;
+    padding-bottom: 20px;
+  }
+  
+  .faqQuestion {
+    font-weight: 600;
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: var(--primary);
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .faqToggle {
+    font-size: 24px;
+  }
+  
+  .faqQuestion.active {
+    color: var(--primary);
+  }
+  
+  .faqAnswer {
+    display: none;
+    padding: 10px 0;
+  }
+  
+  .faqAnswer.show {
+    display: block;
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .supportHero h1 {
+      font-size: 36px;
+    }
+    
+    .contentSection {
+      padding: 20px;
+    }
+  }

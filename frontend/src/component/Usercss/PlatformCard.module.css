@@ -1,0 +1,74 @@
+.platform {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  width: 80vw;
+}
+
+.platform label {
+  font-weight: bold;
+  color: #2cd3c6;
+  font-size: 18px;
+  margin-right: 20px;
+  width: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.input-box {
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  background-color: #2a2f3d;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 20px;
+  flex: 1;
+  padding: 30px;
+  flex-wrap: wrap;
+  cursor: pointer; /* Now whole box clickable */
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.input-box:hover {
+  background-color: #364152; /* Slightly lighter on hover */
+  transform: scale(1.02); /* Slight pop effect on hover */
+  box-shadow: 0 0 10px rgb(0, 0, 0);
+}
+
+.input-box .name,
+.input-box .rank {
+  font-size: 16px;
+  color: white;
+}
+
+/* No button styles needed now */
+
+.activePlatformContainer {
+  margin-top: 20px;
+  background-color: #2a2f3d;
+  width: 100%;
+  padding: 20px;
+  border-radius: 10px;
+  animation: fadeIn 0.5s ease;
+}
+
+.activePlatformContainer h3 {
+  margin-bottom: 15px;
+  color: #2cd3c6;
+  font-size: 18px;
+}
+
+/* Fade in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

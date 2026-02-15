@@ -1,0 +1,259 @@
+
+
+.container {
+  max-width: 900px;
+  margin: 6rem auto;
+  padding: 1.5rem;
+  font-family: 'Poppins', sans-serif;
+  background: #0d1117;
+  border-radius: 20px;
+  
+  box-shadow: 0 0 30px rgba(0, 255, 255, 0.05);
+  color: #f8fafc;
+}
+
+.header {
+  font-size: 2.5rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, #60a5fa, #a78bfa, #f472b6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+/* Replace the maintenanceOverlay with these styles */
+.maintenanceContainer {
+  background: #111827;
+  border-radius: 16px;
+  padding: 2rem;
+  margin: 1rem 0;
+  text-align: center;
+  border: 1px solid #334155;
+  box-shadow: 0 8px 24px rgba(255, 255, 255, 0.06);
+}
+
+.maintenanceMessage {
+  font-size: 1.5rem;
+  font-weight: 700;
+  background: linear-gradient(to right, #facc15, #f472b6, #a78bfa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin: 0;
+}
+
+.subheader {
+  font-size: 1rem;
+  color: #cbd5e1;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.searchForm {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 2rem;
+  gap: 1rem;
+}
+
+.searchInput {
+  padding: 0.9rem 1.2rem;
+  border: 2px solid #334155;
+  border-radius: 12px;
+  width: 320px;
+  font-size: 1rem;
+  background: #1e293b;
+  color: #f1f5f9;
+  outline: none;
+}
+
+.searchInput:focus {
+  border-color: #7dd3fc;
+  box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.4);
+}
+
+.searchButton {
+  padding: 0.9rem 1.5rem;
+  background: linear-gradient(to right, #10b981, #3b82f6);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.searchButton:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 12px #3b82f6aa;
+}
+
+.card {
+  background: #111827;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(255, 255, 255, 0.06);
+  padding: 2rem;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.profileHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+
+.username {
+  font-size: 2rem;
+  font-weight: 600;
+  background: linear-gradient(90deg, #22d3ee, #a78bfa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.rankReputation {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  color: #fcd34d;
+  font-weight: 500;
+}
+
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.badge {
+  background: linear-gradient(90deg, #f43f5e, #ec4899);
+  color: #fff;
+  padding: 0.4rem 1rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  box-shadow: 0 0 6px rgba(255, 0, 128, 0.2);
+}
+
+.divider {
+  height: 2px;
+  background: linear-gradient(to right, #0ea5e9, #7c3aed);
+  margin: 2rem 0;
+  border: none;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1.5rem;
+}
+
+.statItem {
+  text-align: center;
+  background: #1e293b;
+  padding: 1rem;
+  border-radius: 1rem;
+  border: 1px solid #334155;
+  transition: 0.3s ease;
+}
+
+.statItem:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.05);
+}
+
+.statValue {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #38bdf8;
+  margin: 0.5rem 0;
+}
+
+.statLabel {
+  color: #94a3b8;
+}
+
+.difficultyStats {
+  margin-top: 2rem;
+}
+
+.difficultyStats h3 {
+  font-size: 1.2rem;
+  color: #f9fafb;
+  margin-bottom: 1rem;
+  border-bottom: 1px dashed #64748b;
+  padding-bottom: 0.5rem;
+}
+
+.difficultyItem {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid #334155;
+  color: #f1f5f9;
+  font-weight: 500;
+}
+
+.difficultyItem:nth-child(1) span:last-child {
+  color: #10b981; /* green for easy */
+}
+
+.difficultyItem:nth-child(2) span:last-child {
+  color: #facc15; /* yellow for medium */
+}
+
+.difficultyItem:nth-child(3) span:last-child {
+  color: #ef4444; /* red for hard */
+}
+
+.loading,
+.error {
+  text-align: center;
+  font-size: 1rem;
+  margin: 2rem 0;
+}
+
+.error {
+  color: #f87171;
+}
+
+.footer {
+  text-align: center;
+  color: #64748b;
+  font-size: 0.85rem;
+  margin-top: 3rem;
+}
+.maintenanceOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  backdrop-filter: blur(8px);
+  background: radial-gradient(circle at center,#333333, #1a1a1a 100%, #0d0d0d);
+  z-index: 49;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.maintenanceMessage {
+  font-size: 2.2rem;
+  font-weight: 700;
+  text-align: center;
+  padding: 2rem;
+  background: linear-gradient(to right, #facc15, #f472b6, #a78bfa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
