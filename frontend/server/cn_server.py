@@ -2,7 +2,7 @@ from flask import Flask, request, jsonify
 from bs4 import BeautifulSoup
 import requests
 from flask_cors import CORS
-
+import os
 # Initialize Flask app
 app = Flask(__name__)
 CORS(app)
@@ -60,5 +60,10 @@ def code360_profile():
     except Exception as e:
         return jsonify({"error": f"Failed to retrieve data: {str(e)}"}), 500
 
-if __name__ == '__main__':
-    app.run(debug=True)
+
+
+
+if __name__ == "__main__":
+    port = int(os.environ.get("PORT", 5001))
+    app.run(host="0.0.0.0", port=port)
+
